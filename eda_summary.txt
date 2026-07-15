@@ -1,0 +1,47 @@
+
+exploratory data analysis summary
+
+1. dataset overview
+total customers: 8
+total columns: 7
+missing values: 0
+duplicate rows: 0
+
+2. age analysis
+average age: 22.25
+median age: 22.00
+minimum age: 21
+maximum age: 24
+
+3. amount analysis
+total amount: 16300.57
+average amount: 2037.57
+median amount: 1900.00
+minimum amount: 1500.00
+maximum amount: 3000.00
+
+4. city analysis
+city with most customers: Bengaluru
+number of customers: 3
+city with highest total amount: Bengaluru
+highest city amount: 5700.00
+
+5. customer analysis
+highest amount customer: Anjali
+highest amount: 3000.00
+lowest amount customer: Ravi Kumar
+lowest amount: 1500.00
+
+6. outlier analysis
+q1: 1775.00
+q3: 2125.14
+iqr: 350.14
+number of amount outliers: 1
+
+7. correlation analysis
+correlation between age and amount: -0.12
+
+8. conclusion
+the dataset was analyzed using descriptive statistics,
+group analysis, trend analysis, outlier detection,
+correlation analysis and data visualizations.

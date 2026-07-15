@@ -1,0 +1,9 @@
+customer_id,name,age,city,join_date,amount
+101,Ravi Kumar,22,Hyderabad,2025-01-15,1500.0
+102,Priya,21,Bengaluru,2025-02-10,2000.0
+103,Arjun,22,Bengaluru,2025-03-12,1800.0
+104,Sneha,23,Mumbai,2025-04-05,1900.0
+105,Rahul,22,Hyderabad,2025-05-18,2500.57
+106,Anjali,22,Mumbai,2025-04-05,3000.0
+107,Kiran,22,Puducherry,2025-06-25,1700.0
+108,Meena,24,Bengaluru,2025-07-15,1900.0
